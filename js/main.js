@@ -235,8 +235,3 @@ function searchBook() {
     }
   });
 }
-
-// const textTitle = document.getElementsByClassName('title')
-// const textForDelete = document.createElement('h6');
-// textForDelete.innerHTML = 'doble click for deleted'
-// textTitle[0].appendChild(textForDelete)
